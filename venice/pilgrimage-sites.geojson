@@ -1,0 +1,62 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.3396,
+          45.4345
+        ]
+      },
+      "properties": {
+        "id": "sanmarco",
+        "name": "San Marco",
+        "image_x_percent": 41.71,
+        "image_y_percent": 55.08,
+        "source": "https://www.geonames.org/7535507",
+        "note": "Basilica anchor for the San Marco complex and nearby procession stops",
+        "placement": "Estimated from QGIS control points"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.336,
+          45.438
+        ]
+      },
+      "properties": {
+        "id": "rialto",
+        "name": "Rialto",
+        "image_x_percent": 36.5,
+        "image_y_percent": 38.79,
+        "source": "https://en.wikipedia.org/wiki/Rialto_Bridge",
+        "note": "Crossing used as a reference for the Rialto district",
+        "placement": "Estimated from QGIS control points"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.34333,
+          45.43472
+        ]
+      },
+      "properties": {
+        "id": "zaccaria",
+        "name": "San Zaccaria",
+        "image_x_percent": 51.01,
+        "image_y_percent": 57.76,
+        "source": "https://en.wikipedia.org/wiki/San_Zaccaria,_Venice",
+        "note": "Church complex",
+        "placement": "Estimated from QGIS control points"
+      }
+    }
+  ]
+}
