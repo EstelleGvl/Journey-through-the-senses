@@ -57,6 +57,25 @@
         "note": "Church complex",
         "placement": "Estimated from QGIS control points"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.349911111111112,
+          45.43480833333333
+        ]
+      },
+      "properties": {
+        "id": "arsenal",
+        "name": "Arsenal \u00b7 Porta di Terra",
+        "image_x_percent": 68.54,
+        "image_y_percent": 58.49,
+        "source": "https://it.wikipedia.org/wiki/Porta_di_Terra_dell%27Arsenale_di_Venezia",
+        "note": "Historic land gate used as a reference for the shipyard complex",
+        "placement": "Estimated from QGIS control points"
+      }
     }
   ]
 }
