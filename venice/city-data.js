@@ -8,13 +8,13 @@ window.CITY_DATA = {
   venice: {
     title:"Venice, while the galley waited", kicker:"4 May–6 June 1480", image:"images/venice-1500.jpg",
     mapTitle:"Jacopo de’ Barbari, View of Venice (1500)",
-    mapNote:"A near-contemporary bird’s-eye view made twenty years after the journey. San Marco, Rialto, San Zaccaria and the Arsenal use the QGIS control points. Other pins are approximate visual placements. Lines show the order of places in each account.",
+    mapNote:"A near-contemporary bird’s-eye view made twenty years after the journey. Building pins are estimated from the QGIS control points. Murano is marked at island scale. Lodging and galley locations are approximate. Lines show the order of places in each account.",
     sourceUrl:"https://commons.wikimedia.org/wiki/File:Jacopo_de%27_Barbari_-_View_of_Venice_-_Google_Art_Project.jpg",
     places:{
-      fondaco:{label:"Fondaco dei Tedeschi",x:56,y:47}, rialto:{label:"Rialto",x:36.5,y:38.79}, sanmarco:{label:"San Marco & Piazza",x:41.71,y:55.08}, palace:{label:"Doge’s Palace",x:76,y:62},
-      salvatore:{label:"San Salvador",x:63,y:51}, giovannipaolo:{label:"SS. Giovanni e Paolo",x:70,y:40}, frari:{label:"Santa Maria Gloriosa dei Frari",x:40,y:54},
-      carita:{label:"Santa Maria della Carità",x:51,y:65}, zaccaria:{label:"San Zaccaria",x:51.01,y:57.76}, crociferi:{label:"Crociferi",x:62,y:36},
-      arsenal:{label:"Arsenal · Porta di Terra",x:68.54,y:58.49}, murano:{label:"Murano",x:56,y:22}, elena:{label:"Sant’Elena",x:92,y:66}, inn:{label:"Pilgrims’ lodging",x:58,y:51}, galley:{label:"Galley · approximate waterfront location",x:75,y:72}
+      fondaco:{label:"Fondaco dei Tedeschi",x:37.29,y:38.42}, rialto:{label:"Rialto",x:36.5,y:38.79}, sanmarco:{label:"San Marco & Piazza",x:41.71,y:55.08}, palace:{label:"Doge’s Palace",x:43.37,y:58.96},
+      salvatore:{label:"San Salvador",x:36.68,y:42.51}, giovannipaolo:{label:"SS. Giovanni e Paolo",x:47.14,y:38.68}, frari:{label:"Santa Maria Gloriosa dei Frari",x:19.08,y:37.99},
+      carita:{label:"Santa Maria della Carità",x:19.79,y:60.48}, zaccaria:{label:"San Zaccaria",x:51.01,y:57.76}, crociferi:{label:"Crociferi",x:40.99,y:29.7},
+      arsenal:{label:"Arsenal · Porta di Terra",x:68.54,y:58.49}, murano:{label:"Murano",x:56,y:22}, elena:{label:"Sant’Elena",x:96.18,y:81.87}, inn:{label:"Pilgrims’ lodging · approximate area",x:58,y:51}, galley:{label:"Galley · approximate waterfront location",x:75,y:72}
     },
     stops:[
       {a:"barbatre",d:"4 May · vespers",p:"inn",t:"Arrives and begins a stay of more than a month."},

@@ -76,6 +76,150 @@
         "note": "Historic land gate used as a reference for the shipyard complex",
         "placement": "Estimated from QGIS control points"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.3405,
+          45.4337
+        ]
+      },
+      "properties": {
+        "id": "palace",
+        "name": "Doge\u2019s Palace",
+        "image_x_percent": 43.37,
+        "image_y_percent": 58.96,
+        "source": "https://en.wikipedia.org/wiki/Doge%27s_Palace",
+        "placement": "Estimated from QGIS control points"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.3364,
+          45.4382
+        ]
+      },
+      "properties": {
+        "id": "fondaco",
+        "name": "Fondaco dei Tedeschi",
+        "image_x_percent": 37.29,
+        "image_y_percent": 38.42,
+        "source": "https://www.geonames.org/7910539/fondaco-dei-tedeschi.html",
+        "placement": "Estimated from QGIS control points"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.3364,
+          45.437
+        ]
+      },
+      "properties": {
+        "id": "salvatore",
+        "name": "San Salvador",
+        "image_x_percent": 36.68,
+        "image_y_percent": 42.51,
+        "source": "https://en.wikipedia.org/wiki/List_of_churches_in_Venice",
+        "placement": "Estimated from QGIS control points"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.3418,
+          45.4393
+        ]
+      },
+      "properties": {
+        "id": "giovannipaolo",
+        "name": "SS. Giovanni e Paolo",
+        "image_x_percent": 47.14,
+        "image_y_percent": 38.68,
+        "source": "https://www.wikidata.org/wiki/Q155225",
+        "placement": "Estimated from QGIS control points"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.32611,
+          45.43667
+        ]
+      },
+      "properties": {
+        "id": "frari",
+        "name": "Santa Maria Gloriosa dei Frari",
+        "image_x_percent": 19.08,
+        "image_y_percent": 37.99,
+        "source": "https://en.wikipedia.org/wiki/List_of_churches_in_Venice",
+        "placement": "Estimated from QGIS control points"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.3286,
+          45.4311
+        ]
+      },
+      "properties": {
+        "id": "carita",
+        "name": "Santa Maria della Carit\u00e0",
+        "image_x_percent": 19.79,
+        "image_y_percent": 60.48,
+        "source": "https://en.wikipedia.org/wiki/List_of_churches_in_Venice",
+        "placement": "Estimated from QGIS control points"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.339,
+          45.443
+        ]
+      },
+      "properties": {
+        "id": "crociferi",
+        "name": "Crociferi",
+        "image_x_percent": 40.99,
+        "image_y_percent": 29.7,
+        "source": "https://en.wikipedia.org/wiki/List_of_churches_in_Venice",
+        "placement": "Estimated from QGIS control points"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.36583,
+          45.42722
+        ]
+      },
+      "properties": {
+        "id": "elena",
+        "name": "Sant\u2019Elena",
+        "image_x_percent": 96.18,
+        "image_y_percent": 81.87,
+        "source": "https://en.wikipedia.org/wiki/Sant%27Elena%2C_Venice",
+        "placement": "Estimated from QGIS control points"
+      }
     }
   ]
 }
